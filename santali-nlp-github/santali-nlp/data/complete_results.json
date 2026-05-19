@@ -1,0 +1,42 @@
+{
+  "in22_gen_baseline": {
+    "bleu": 24.99,
+    "chrf++": 47.6,
+    "sentences": 1024,
+    "domain": "general (wiki + web)",
+    "published_sota_bleu": 26.8,
+    "note": "Singh et al. 2025 used fine-tuning. Our result is zero-shot."
+  },
+  "in22_conv_baseline": {
+    "bleu": 24.22,
+    "chrf++": 44.27,
+    "sentences": 1503,
+    "domain": "conversational",
+    "published_sota_bleu": "not reported",
+    "note": "First ever reported Santali conv translation benchmark"
+  },
+  "mmloso_test_baseline": {
+    "bleu": 31.94,
+    "chrf++": 52.97,
+    "sentences": 2000,
+    "domain": "MMLoSo parallel data",
+    "note": "Baseline on our own test split"
+  },
+  "tokenizer": {
+    "model": "Unigram-16K SentencePiece",
+    "fertility": 1.351,
+    "nllb_baseline_fertility": 3.02,
+    "improvement_percent": 55.26,
+    "vocab_size": 16000,
+    "ol_chiki_pieces_percent": 88.9,
+    "oov_rate_percent": 0.26
+  },
+  "novel_contributions": [
+    "First dedicated SentencePiece tokenizer for Santali Ol Chiki",
+    "First fastText embeddings for Santali subwords",
+    "First Santali\u2192Hindi translation pipeline",
+    "First Santali\u2192Bengali translation pipeline",
+    "First IN22-Conv benchmark results for Santali",
+    "183K sentence corpus (9x larger than prior work)"
+  ]
+}

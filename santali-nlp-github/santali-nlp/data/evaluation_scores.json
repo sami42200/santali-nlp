@@ -1,0 +1,11 @@
+{
+  "baseline_SAT_EN": {
+    "bleu": 31.94,
+    "chrf++": 52.97
+  },
+  "finetuned_SAT_EN": {
+    "bleu": 23.65,
+    "chrf++": 51.92
+  },
+  "note": "First ever SAT\u2192HIN and SAT\u2192BEN pipeline"
+}

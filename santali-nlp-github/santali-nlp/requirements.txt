@@ -1,0 +1,27 @@
+# Santali NLP Pipeline — Python dependencies
+# Tested on Python 3.10+ (Kaggle environment, May 2026)
+
+# ── Core data & ML ────────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+datasets>=2.14.0          # HuggingFace datasets (Wikipedia, Flores-200)
+sentencepiece>=0.1.99     # Tokenizer training & inference
+
+# ── Embeddings ────────────────────────────────────────────────────────────────
+fasttext-wheel>=0.9.2     # fastText (pip-installable wheel)
+scipy>=1.11.0             # Mann-Whitney U test
+
+# ── Machine translation ───────────────────────────────────────────────────────
+transformers>=4.40.0      # IndicTrans2 base model
+peft==0.11.1              # LoRA fine-tuning (pin version — API changes)
+sacrebleu>=2.3.1          # BLEU + chrF++ evaluation
+accelerate>=0.21.0        # Hugging Face trainer backend
+
+# ── Visualisation (optional, for corpus statistics plots) ─────────────────────
+matplotlib>=3.7.0
+
+# ── IndicTransToolkit (install separately — see below) ────────────────────────
+# pip install git+https://github.com/AI4Bharat/IndicTransToolkit.git
+# Required for Stages 4 and 5 (backtranslation + fine-tuning) only.
+# Not on PyPI — must be installed from GitHub.
